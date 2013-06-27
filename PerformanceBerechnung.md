@@ -3,6 +3,7 @@ Eine kurze Zusammenfassung, was meiner Meinung nach Performance-Relevante Operat
 Hauptsächlich, um die Implementierung von #92 etwas "strukturierter" zu machen.
 
 __Konto__
+
 Operation | Perf-Relevant | Anzahl oder Kurs | Bemerkung
 ----------|:-------------:|:----------------:|----------
 DEPOSIT | Nein | A | Kommt immer "von extern"
@@ -18,6 +19,7 @@ BUY | Nein | - | das ist erstmal gegen die Intuition. Aber der Kauf eines Wertpa
 SELL | Nein | - | siehe BUY - evtl. trotzdem zu beachten wegen Gebühren!
 
 __Depot__
+
 Operation | Perf-Relevant | Anzahl oder Kurs | Bemerkung
 ----------|:-------------:|:----------------:|----------
 BUY | Nein | - | siehe Konto/Buy - evtl. zu beachten wegen Gebühren - ABER entweder beim Depot ODER beim Gegenkonto - auf keinen Fall 2x :-)
