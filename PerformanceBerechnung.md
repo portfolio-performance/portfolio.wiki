@@ -31,10 +31,10 @@ DELIVERY_OUTBOUND | Nein | A | siehe DELIVERY_INBOUND - das ist ein "SELL + REMO
 
 So, damit habe ich mal einen Überblick, was unter welchen Umständen passieren muß.
 Da die Transaktions per Default nur einen Tag haben (keine Stunde) denke ich, daß ich pro Tag folgendermaßen vorgehe:
-1) Anzahl + Kurs Vortag holen - falls am Anfang: K "willkürlich" 1 (= 100% :-) ) , Anzahl entsprechend aus dem Portfolio-Wert bestimmen
-2) mit dem Kurs vom Vortag alle Transaktionen abhandeln, die NICHT Performance-Relevant sind (sprich, nur Auswirkungen auf die Anzahl des virtuellen Wertpapiers haben)
-3) dann aufgrund des Portfolio-Wertes (Kontostand + Wertpapierwerte) den neuen Kurs berechnen: Portfoliowert / neue Anzahl (bekannt) = neuer Kurs
-4) die Werte speichern ... neuer Kurs = neue akkumulierte Performance; neuer Kurs - alter Kurs = delta-Performance
+1. Anzahl + Kurs Vortag holen - falls am Anfang: K "willkürlich" 1 (= 100% :-) ) , Anzahl entsprechend aus dem Portfolio-Wert bestimmen
+2. mit dem Kurs vom Vortag alle Transaktionen abhandeln, die NICHT Performance-Relevant sind (sprich, nur Auswirkungen auf die Anzahl des virtuellen Wertpapiers haben)
+3. dann aufgrund des Portfolio-Wertes (Kontostand + Wertpapierwerte) den neuen Kurs berechnen: Portfoliowert / neue Anzahl (bekannt) = neuer Kurs
+4. die Werte speichern ... neuer Kurs = neue akkumulierte Performance; neuer Kurs - alter Kurs = delta-Performance
 
 2 + 3 könnte man auch umgekehrt machen, aber irgendwie finde ich es so "intuitiver" - außerdem hat man dann auch bei einem Kauf eines Fonds den durch den Ausgabeausschlag verursachten Performance-Verlust gleich mit drin - und nicht erst am nächsten Tag.
 Theoretisch könnte man natürlich auch 2+3 "durcheinander" machen, je nachdem wie die Transaktionen kommen (wäre sogar eigentlich der "richtige" Weg), aber wenn die Transaktionen eh innerhalb des Tages nicht geordnet sind, ist das IMHO Quatsch.
