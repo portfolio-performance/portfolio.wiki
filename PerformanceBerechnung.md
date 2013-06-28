@@ -31,6 +31,7 @@ DELIVERY_OUTBOUND | Nein | A | siehe DELIVERY_INBOUND - das ist ein "SELL + REMO
 
 So, damit habe ich mal einen Überblick, was unter welchen Umständen passieren muß.
 Da die Transaktions per Default nur einen Tag haben (keine Stunde) denke ich, daß ich pro Tag folgendermaßen vorgehe:
+
 1. Anzahl + Kurs Vortag holen - falls am Anfang: K "willkürlich" 1 (= 100% :-) ) , Anzahl entsprechend aus dem Portfolio-Wert bestimmen
 2. mit dem Kurs vom Vortag alle Transaktionen abhandeln, die NICHT Performance-Relevant sind (sprich, nur Auswirkungen auf die Anzahl des virtuellen Wertpapiers haben)
 3. dann aufgrund des Portfolio-Wertes (Kontostand + Wertpapierwerte) den neuen Kurs berechnen: Portfoliowert / neue Anzahl (bekannt) = neuer Kurs
