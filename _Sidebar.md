@@ -1,12 +1,16 @@
 Inhalt
 * [Home](Home)
-* Wertpapiere
+* [Wertpapiere](Wertpapiere)
   * Kurse
+  * [Kurslieferanten](Kurslieferanten)
+* [Eingabemöglichkeiten] (Eingabemöglichkeiten)
 * Konten
 * Portfolios
 * Performance
   * True-Time Weighted Rate of Return
   * Interner Zinsfuß
+  * [Risikokennzahlen](Risikokennzahlen)
+* [Klassifizierungen](Klassifizierungen)
 * [FAQ](FAQ)
 
 Links
