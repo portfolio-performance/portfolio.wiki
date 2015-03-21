@@ -1,3 +1,0 @@
-# Drawdown
-
-# Volatilität

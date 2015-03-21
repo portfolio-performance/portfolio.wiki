@@ -3,13 +3,13 @@ Inhalt
 * [Wertpapiere](Wertpapiere)
   * Kurse
   * [Kurslieferanten](Kurslieferanten)
-* [Eingabemöglichkeiten] (Eingabemöglichkeiten)
+* [Eingabemöglichkeiten](Eingabemöglichkeiten)
 * Konten
 * Portfolios
 * Performance
   * True-Time Weighted Rate of Return
   * Interner Zinsfuß
-  * [Risikokennzahlen](Risikokennzahlen)
+  * [Volatilität](Volatilität.md)
 * [Klassifizierungen](Klassifizierungen)
 * [FAQ](FAQ)
 
