@@ -19,3 +19,7 @@ und falls nötig
 ```
 
 [Danke](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__787163)
+
+## Kann man historische Kurse mehrerer Wertpapiere gleichzeitig exportieren?
+
+Man kann alle Kurse auf einmal exportieren mit *Datei* -> *Exportieren...* -> *Wertpapiere* -> *Alle historischen Kurse*. Das Ergebnis ist einen [CSV](http://de.wikipedia.org/wiki/CSV_%28Dateiformat%29) Datei die man in Excel öffnen kann. Für jedes Wertpapier gibt es eine eigene Spalte.
