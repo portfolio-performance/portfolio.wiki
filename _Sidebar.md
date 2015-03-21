@@ -9,7 +9,7 @@ Inhalt
 * Performance
   * True-Time Weighted Rate of Return
   * Interner Zinsfuß
-  * [Volatilität](Volatilität.md)
+  * [Volatilität](Volatilität)
 * [Klassifizierungen](Klassifizierungen)
 * [FAQ](FAQ)
 
