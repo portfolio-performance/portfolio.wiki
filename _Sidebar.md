@@ -10,7 +10,8 @@ Inhalt
   * True-Time Weighted Rate of Return
   * Interner Zinsfuß
   * [Volatilität](Volatilität)
-* [Klassifizierungen](Klassifizierungen)
+* Klassifizierungen
+  * [Rebalancing](Rebalancing)
 * [FAQ](FAQ)
 
 Links
