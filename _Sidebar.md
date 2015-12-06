@@ -1,9 +1,10 @@
 Inhalt
 * [Home](Home)
-* [Wertpapiere](Wertpapiere)
+* Wertpapiere
   * Kurse
-  * [Kurslieferanten](Kurslieferanten)
-* [Eingabemöglichkeiten](Eingabemöglichkeiten)
+* Import
+  * CSV
+  * [PDF Dateien](PDF Dokumente)
 * Konten
 * Portfolios
 * Performance
