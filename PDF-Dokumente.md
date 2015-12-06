@@ -1,6 +1,8 @@
 # Buchungen aus PDF Dokumenten importieren
 
-Historische Buchungen können aus PDF Dokumenten importiert werden. Typischerweise sind das die Dokumente, die man im Postfach seines Brokers herunterladen kann.
+Historische Buchungen können aus PDF Dateien importiert werden. Typischerweise sind das die Dokumente, die man im Postfach seines Brokers herunterladen kann.
+
+Aufruf über das Menü **Datei** -> **Importieren...** -> **Bank**.
 
 Die PDF Datei wird zunächst in reinen Text umgewandelt. Anschliessend werden die Buchungsdaten per [regulären Ausdrücken](https://de.wikipedia.org/wiki/Regulärer_Ausdruck) ausgelesen. Darum kann der Import schon mal schief gehen, z.B. wenn die Bank ihr Format ändert, oder neue Abrechnungsinformationen auftauchen. Nicht ohne Grund ist die Funktionalität als "experimentell" gekennzeichnet.
 
