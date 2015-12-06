@@ -4,7 +4,7 @@ Inhalt
   * Kurse
 * Import
   * CSV
-  * [PDF Dateien](PDF Dokumente)
+  * [PDF Dateien](PDF_Dokumente)
 * Konten
 * Portfolios
 * Performance
