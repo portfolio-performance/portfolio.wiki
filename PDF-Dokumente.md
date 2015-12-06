@@ -1,4 +1,4 @@
-# Buchungen aus PDF Dokumente importieren
+# Buchungen aus PDF Dokumenten importieren
 
 Historische Buchungen können aus PDF Dokumenten importiert werden. Typischerweise sind das die Dokumente, die man im Postfach seines Brokers herunterladen kann.
 
@@ -19,9 +19,9 @@ Anmerkungen:
 1. Bei der Consorsbank werden für Dividendengutschriftfen zwei Buchugnen generiert: einmal die Dividende selber, und einmal die Steuerbuchung.
 2. Bei Flatex werden für Kauf- und Verkaufsbuchungen momentan nur "Sammelabrechnungen" unterstützt.
 
-## PDF Dokumente unterstüzten
+## Und andere PDF Dokumente?
 
-Um neue PDF Dokumente zu unterstüzten:
+Andere Dokumente kann im Source Code hinzufügen. Wer sich daran versuchen kann, schaut sich z.B. den [Importer für die Deutsche Bank](https://github.com/buchen/portfolio/blob/master/name.abuchen.portfolio/src/name/abuchen/portfolio/datatransfer/DeutscheBankPDFExctractor.java) an. Ansonsten kann ich - wenn Zeit und Muße vorhanden ist - auch Dokumente hinzufügen. Dazu braucht es den Text:
 * Im Menü "Datei" -> "Importieren..." -> "Debug: Text aus PDF extrahieren..." den Text aus der PDF Datei generieren
 * Gegebenenfalls private Informationen wie Namen, Anschrift oder genaue Buchungswerte ändern. Dabei aber unbedingt darauf achten, dass man keine neuen Zeilen, keine Zeilenümbrüche, oder Leerzeichen oder ähnliches einfügt.
-* Neuen [Githbu Issue](https://github.com/buchen/portfolio/issues/new) öffnen mit dem Text anlegen
+* Neuen [Github Issue](https://github.com/buchen/portfolio/issues/new) öffnen mit dem Text anlegen
