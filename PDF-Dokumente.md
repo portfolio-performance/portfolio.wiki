@@ -16,11 +16,11 @@ Aktuell werden folgende Banken und Buchungstypen unterstützt:
 | Deutsche Bank | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | DAB Bank | :heavy_check_mark: | | :heavy_check_mark: |
 | Flatex *2)* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-
+| ING-DiBa | :heavy_check_mark: | | :heavy_check_mark: |
 Anmerkungen:
 
 1. Bei der Consorsbank werden für Dividendengutschriftfen zwei Buchugnen generiert: einmal die Dividende selber, und einmal die Steuerbuchung.
-2. Bei Flatex werden für Kauf- und Verkaufsbuchungen momentan nur "Sammelabrechnungen" unterstützt.
+2. Bei Flatex werden für Verkaufsbuchungen momentan nur "Sammelabrechnungen" unterstützt.
 
 ## Und andere PDF Dokumente?
 
