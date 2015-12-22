@@ -17,6 +17,8 @@ Aktuell werden folgende Banken und Buchungstypen unterstützt:
 | DAB Bank | :heavy_check_mark: | | :heavy_check_mark: |
 | Flatex *2)* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | ING-DiBa | :heavy_check_mark: | | :heavy_check_mark: |
+| S Broker | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
 Anmerkungen:
 
 1. Bei der Consorsbank werden für Dividendengutschriftfen zwei Buchugnen generiert: einmal die Dividende selber, und einmal die Steuerbuchung.
