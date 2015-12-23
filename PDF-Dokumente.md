@@ -10,7 +10,7 @@ Aktuell werden folgende Banken und Buchungstypen unterstützt:
 
 | Bank | Kauf | Verkauf | Dividende |
 | ----- | ----- | -------- | ---------- |
-| comdirect | :heavy_check_mark: | | :heavy_check_mark: |
+| comdirect | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Commerzbank | | | :heavy_check_mark: |
 | Consorsbank *1)* | :heavy_check_mark: | | :heavy_check_mark: |
 | Deutsche Bank | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
