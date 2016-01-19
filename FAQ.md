@@ -1,4 +1,4 @@
-# Frequently (and Infrequently) Asked Questions
+# Frequently Asked Questions
 
 ## Exit Code=13
 
