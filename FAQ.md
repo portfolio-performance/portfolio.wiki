@@ -1,5 +1,13 @@
 # Frequently (and Infrequently) Asked Questions
 
+## Exit Code=13
+
+Portfolio Performance startet mit der Fehlermeldung "Java was started but returned exit code=13".
+
+Das Problem ist eine falsche Bit Version des Programms. 
+Relevant ist leider nicht die Bit Version des Betriebsystems.
+Wenn man auf einem 64bit Windows ein 32bit Java installiert, brauchst man auch die 32bit Version von PP.
+
 ## Wie kann ich einen Proxy konfigurieren?
 
 Eine Proxy kann man über die Einstellungen konfigurieren:
