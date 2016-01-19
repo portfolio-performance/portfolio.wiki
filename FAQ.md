@@ -2,11 +2,20 @@
 
 ## Exit Code=13
 
-Portfolio Performance startet mit der Fehlermeldung "Java was started but returned exit code=13".
+*Portfolio Performance startet mit der Fehlermeldung "Java was started but returned exit code=13".*
 
 Das Problem ist eine falsche Bit Version des Programms. 
 Relevant ist leider nicht die Bit Version des Betriebsystems.
 Wenn man auf einem 64bit Windows ein 32bit Java installiert, brauchst man auch die 32bit Version von PP.
+
+## Mac OS X: Unresolved requirement
+
+*Nach dem Start kommt folgende Fehlermeldung:*
+```
+Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=1.7))"
+```
+
+Portfolio Performance braucht Java in der Version 8. Unter Mac OS X muss man dazu das [Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) installieren. Es reicht nicht, nur die Java Runtime Environment (JRE) zu installieren. Aus welchen Gründen auch immer wird die nicht gezogen und stattdessen das alte (legacy) Java 6 von Apple verwendet.
 
 ## Wie kann ich einen Proxy konfigurieren?
 
