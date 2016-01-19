@@ -1,3 +1,5 @@
+![Logo](https://raw.githubusercontent.com/buchen/portfolio/master/name.abuchen.portfolio.ui/icons/pp_48%402x.png)
+
 Inhalt
 * [Home](Home)
 * Wertpapiere
