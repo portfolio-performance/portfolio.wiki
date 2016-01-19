@@ -2,23 +2,15 @@
 
 ## Wie kann ich einen Proxy konfigurieren?
 
-Falls jemand das Programm hinter einer Firewall verwenden will, kann man die notwendige Proxy-Konfiguration in der `PortfolioPerformance.ini` ergänzen. Dazu fügt man unterhalb des Eintrags `-vmargs` folgende Zeilen hinzu:
-```
--Dhttp.proxyHost=<URL>
--Dhttp.proxyPort=<Port>
--Dhttps.proxyHost=<URL>
--Dhttps.proxyPort=<Port>
-```
+Eine Proxy kann man über die Einstellungen konfigurieren:
 
-und falls nötig
-```
--Dhttp.proxyUser=<Username>
--Dhttp.proxyPassword=<Passwort>
--Dhttps.proxyUser=<Username>
--Dhttps.proxyPassword=<Passwort>
-```
+<img src="https://raw.githubusercontent.com/buchen/portfolio/1a6f15366d827df788496a28b8216498f4265308/images/nn_proxy_config.png" width="471" height="295">
 
-[Danke](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__787163)
+Falls eine Proxy-Server-Authentifizierung notwendig ist, kann man den Benutzer und das Passwort in der `PortfolioPerformance.ini` ergänzen. Dazu fügt man *unterhalb des Eintrags `-vmargs`* folgende Zeilen hinzu:
+```
+-Dname.abuchen.portfolio.proxyUser=<benutzer>
+-Dname.abuchen.portfolio.proxyPassword=<passwort>
+```
 
 ## Kann man historische Kurse mehrerer Wertpapiere gleichzeitig exportieren?
 
