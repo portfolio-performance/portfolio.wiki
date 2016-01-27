@@ -2,6 +2,7 @@
 
 Inhalt
 * [Home](Home)
+* Erste Schritte (Anleitung)
 * Wertpapiere
   * Kurse
 * Import
