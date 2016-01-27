@@ -2,7 +2,7 @@
 
 Inhalt
 * [Home](Home)
-* Erste Schritte (Anleitung)
+* Erste Schritte (Anleitung) [Erste Schritte (Anleitung)](https://github.com/buchen/portfolio/wiki/Erste-Schritte)
 * Wertpapiere
   * Kurse
 * Import
