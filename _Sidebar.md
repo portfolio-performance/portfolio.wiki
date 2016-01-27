@@ -4,6 +4,7 @@ Inhalt
 * [Home](Home)
 * [Erste Schritte (Anleitung)](https://github.com/buchen/portfolio/wiki/Erste-Schritte)
 * Wertpapiere
+  * [Anleitung: Wertpapier hinzufügen](https://github.com/buchen/portfolio/wiki/Erste-Schritte)
   * Kurse
 * Import
   * CSV
