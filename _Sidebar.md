@@ -2,9 +2,9 @@
 
 Inhalt
 * [Home](Home)
-* [Erste Schritte (Anleitung)](https://github.com/buchen/portfolio/wiki/Erste-Schritte)
+* [Erste Schritte (Anleitung)](Erste Schritte)
 * Wertpapiere
-  * [Hinzufügen](https://github.com/buchen/portfolio/wiki/Erste-Schritte)
+  * [Hinzufügen](Erste Schritte)
   * Kurse
 * Import
   * CSV
