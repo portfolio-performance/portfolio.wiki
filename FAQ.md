@@ -56,3 +56,8 @@ Die Aktiensplit Funktionalität ist etwas "brute force" implementiert - es werde
 ### Woher den aktuellen Goldkurs nehmen?
 
 Im Prinzip in dem man ein passendes Wertpapier findet. Siehe [hier für Unzen](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__st__700__p__911611#entry911611) oder [hier für Gramm und Kilo](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__1009508).
+
+
+### Können Anleihen erfasst werden?
+
+Aktuell werden die Besonderheiten von Anleiheninvestments (Stückzinsen, Stückelung, etc.) vom Programm nicht direkt unterstützt, die Implemntierung ist [angedacht](https://github.com/buchen/portfolio/issues/177). In der Zwischenzeit lassen sich Anleihen über Umwege als einfaches Wertpapier abbilden, [siehe Anregung im Forum](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__st__960__p__941469#entry941469).
