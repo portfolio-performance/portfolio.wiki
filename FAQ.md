@@ -55,7 +55,7 @@ Die Aktiensplit Funktionalität ist etwas "brute force" implementiert - es werde
 
 ### Woher den aktuellen Goldkurs nehmen?
 
-Im Prinzip in dem man ein passendes Wertpapier findet. Siehe [hier für Unzen](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__st__700__p__911611#entry911611) oder [hier für Gramm und Kilo](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__1009508).
+Im Prinzip in dem man ein passendes Wertpapier findet. Siehe [hier für Unzen](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__st__700__p__911611#entry911611) oder [hier für Gramm und Kilo](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__1009508). Oder [Silber](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__1015040).
 
 
 ### Können Anleihen erfasst werden?
