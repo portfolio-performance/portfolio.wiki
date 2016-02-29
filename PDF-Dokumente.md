@@ -26,7 +26,7 @@ Anmerkungen:
 
 ## Und andere PDF Dokumente?
 
-Andere Dokumente kann im Source Code hinzufügen. Wer sich daran versuchen kann, schaut sich z.B. den [Importer für die Deutsche Bank](https://github.com/buchen/portfolio/blob/master/name.abuchen.portfolio/src/name/abuchen/portfolio/datatransfer/DeutscheBankPDFExctractor.java) an. Ansonsten kann ich - wenn Zeit und Muße vorhanden ist - auch Dokumente hinzufügen. Dazu braucht es den Text:
+Andere Dokumente kann im Source Code hinzufügen. Wer sich daran versuchen möchte, schaut sich z.B. den [Importer für die Deutsche Bank](https://github.com/buchen/portfolio/blob/master/name.abuchen.portfolio/src/name/abuchen/portfolio/datatransfer/pdf/DeutscheBankPDFExctractor.java) an. Ansonsten kann ich - wenn Zeit und Muße vorhanden ist - auch Dokumente hinzufügen. Dazu braucht es den Text:
 * Im Menü "Datei" -> "Importieren..." -> "Debug: Text aus PDF extrahieren..." den Text aus der PDF Datei generieren
 * Gegebenenfalls private Informationen wie Namen, Anschrift oder genaue Buchungswerte ändern. Dabei aber unbedingt darauf achten, dass man keine neuen Zeilen, keine Zeilenümbrüche, oder Leerzeichen oder ähnliches einfügt.
 * Neuen [Github Issue](https://github.com/buchen/portfolio/issues/new) mit dem Text anlegen
