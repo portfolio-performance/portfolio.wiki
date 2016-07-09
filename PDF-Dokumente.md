@@ -17,7 +17,7 @@ Aktuell werden folgende Banken und Buchungstypen unterstützt:
 | DAB Bank | :heavy_check_mark: | | :heavy_check_mark: |
 | DKB | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: |
 | Flatex *2)* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| ING-DiBa | :heavy_check_mark: | | :heavy_check_mark: |
+| ING-DiBa | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Onvista | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | S Broker | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
