@@ -55,7 +55,7 @@ Die Aktiensplit Funktionalität ist etwas "brute force" implementiert - es werde
 
 ### Was tun wenn Yahoo Finance keine (historischen) Kurse hat?
 
-Alternative kann man eine URL konfigurieren. Auf der Seite wird dann nach einer Tabelle gesucht, die Kursdaten enthält. Im Forum gibt es dazu Beispiele [hier](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__1021093).
+Alternativ kann man eine URL konfigurieren. Die Webseite wird dann heruntergeladen und es wird nach einer Tabelle gesucht, die Kursdaten enthält. Im Forum gibt es dazu ein Beispiele [hier](http://www.wertpapier-forum.de/topic/38306-portfolio-performance-mein-neues-programm/page__view__findpost__p__1021093).
 
 ### Woher den aktuellen Goldkurs nehmen?
 
